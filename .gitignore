@@ -1,0 +1,17 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Secrets / signing
+.env
+.env.*.local
+*.jks
+*.keystore
+
+# Node
+market-stream-server/node_modules/
+market-stream-server/.env

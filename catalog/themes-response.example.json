@@ -1,0 +1,36 @@
+{
+  "page": 1,
+  "limit": 30,
+  "total": 1248,
+  "has_more": true,
+  "themes": [
+    {
+      "id": "market-terminal",
+      "name": "Market Terminal",
+      "category": "Investor",
+      "description": "Trading desk \u2022 emerald gain accents",
+      "type": "static",
+      "icon": "\u25a5",
+      "accent": "#39D49A",
+      "background": "#07120F",
+      "surface": "#142820",
+      "text": "#E9FFF4",
+      "preview_url": "https://cdn.example.com/themes/market-terminal/preview.webp",
+      "pack_url": "https://cdn.example.com/themes/market-terminal/pack.zip"
+    },
+    {
+      "id": "ocean-glass",
+      "name": "Ocean Glass",
+      "category": "Nature",
+      "description": "Sea blue \u2022 translucent layers",
+      "type": "live",
+      "icon": "\u2248",
+      "accent": "#54B9C5",
+      "background": "#071A24",
+      "surface": "#123440",
+      "text": "#EAFBFF",
+      "preview_url": "https://cdn.example.com/themes/ocean-glass/preview.webp",
+      "pack_url": "https://cdn.example.com/themes/ocean-glass/pack.zip"
+    }
+  ]
+}

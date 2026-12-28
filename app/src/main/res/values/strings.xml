@@ -1,0 +1,6 @@
+<resources>
+    <string name="wallpaper_description">AURUM live wallpaper service</string>
+    <string name="aurum_clock_widget_description">AURUM Signature Clock widget</string>
+    <string name="aurum_investor_widget_description">Investor Snapshot • IDX and watchlist</string>
+    <string name="aurum_wallpaper_description">AURUM Investor Live Wallpaper</string>
+</resources>

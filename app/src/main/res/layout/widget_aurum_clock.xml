@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:paddingStart="22dp"
+    android:paddingTop="12dp"
+    android:paddingEnd="22dp"
+    android:paddingBottom="12dp"
+    android:background="@drawable/widget_gold_background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="A U R U M   /   PRIVATE EDITION"
+        android:textColor="#DAB770"
+        android:textSize="9sp"
+        android:letterSpacing="0.16"
+        android:textStyle="bold" />
+
+    <TextClock
+        android:id="@+id/widget_clock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:format12Hour="h:mm"
+        android:format24Hour="HH:mm"
+        android:textColor="#F5EFE1"
+        android:textSize="42sp"
+        android:fontFamily="sans"
+        android:textStyle="bold"
+        android:includeFontPadding="false" />
+
+    <TextClock
+        android:id="@+id/widget_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:format12Hour="EEEE  ·  dd MMMM yyyy"
+        android:format24Hour="EEEE  ·  dd MMMM yyyy"
+        android:textColor="#A69D8B"
+        android:textSize="9sp"
+        android:letterSpacing="0.08" />
+</LinearLayout>
